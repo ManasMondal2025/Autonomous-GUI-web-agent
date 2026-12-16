@@ -25,7 +25,7 @@ Give **UI-Venus-2** a website and a task. Follow its actions in Chrome or Chromi
 <div align="center">
 <img src="assets/IRCTC_gif.gif" alt="IRCTC booking preparation in Chrome with Venus Agent Chat beside the page" width="95%">
 <br>
-<sub>2× playback · The agent reaches the payment step and stops · No payment is shown as completed</sub>
+<sub> The agent reaches the payment step and stops · No payment is shown as completed</sub>
 </div>
 
 ---
