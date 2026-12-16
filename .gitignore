@@ -1,0 +1,33 @@
+# Local setup and secrets
+.venv/
+.venv-*/
+.env
+.env.*
+!.env.example
+
+# Python and generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Native builds and recordings
+**/.build/
+**/bin/chrome-controller
+**/captures/
+**/artifacts/
+**/trajectories/
+**/observability/
+**/runs/
+*.log
+nohup.out
+
+# Desktop and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Keep the supplied public demo tracked:
+!assets/IRCTC_gif.gif

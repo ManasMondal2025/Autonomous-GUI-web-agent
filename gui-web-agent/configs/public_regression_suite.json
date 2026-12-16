@@ -1,0 +1,231 @@
+{
+  "common_args": [
+    "--method", "som_dom",
+    "--vlm", "ollama",
+    "--model-path", "qwen2.5vl:3b",
+    "--goal-mode", "both",
+    "--captcha-gate",
+    "--intent-gate-mode", "hybrid",
+    "--max-steps", "25",
+    "--time-budget", "360"
+  ],
+  "scenarios": [
+    {
+      "name": "ET-02 number input form",
+      "task": "Find the number input field on this page, type the number 42 into it, then verify the value 42 is accepted and visible in the field.",
+      "url": "https://practice.expandtesting.com/inputs",
+      "args": [
+        "--max-steps", "10",
+        "--time-budget", "120"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "ET-03 dropdown select option 2",
+      "task": "Find the dropdown on this page and select 'Option 2' from it. Verify that Option 2 is now selected.",
+      "url": "https://practice.expandtesting.com/dropdown",
+      "args": [
+        "--max-steps", "10",
+        "--time-budget", "120"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "ET-04 dynamic loading wait",
+      "task": "Click the Start button on this page and then wait for the text 'Hello World!' to appear. Confirm you can see 'Hello World!' on the page.",
+      "url": "https://practice.expandtesting.com/dynamic_loading/1",
+      "args": [
+        "--max-steps", "15",
+        "--time-budget", "180"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "ET-05 javascript alert accept",
+      "task": "Click the button labelled 'Click for JS Alert' on this page. When the JavaScript alert dialog appears, accept it by clicking OK. Then verify that the result message at the bottom says 'You successfully clicked an alert'.",
+      "url": "https://practice.expandtesting.com/javascript_alerts",
+      "args": [
+        "--max-steps", "12",
+        "--time-budget", "150"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "ET-06 iframe interaction",
+      "task": "Find the TinyMCE rich text editor inside the iframe on this page. Clear any existing content and type the text 'Hello from iframe test'. Verify the text appears in the editor.",
+      "url": "https://practice.expandtesting.com/iframe",
+      "args": [
+        "--max-steps", "15",
+        "--time-budget", "180"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "ET-07 file upload",
+      "task": "Upload the file at test_data/test_upload.txt using the file chooser on this page. Click the Upload button and verify the confirmation message appears showing the filename.",
+      "url": "https://practice.expandtesting.com/upload",
+      "args": [
+        "--max-steps", "15",
+        "--time-budget", "180",
+        "--upload-root", "test_data"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "ET-08 multiple windows new tab",
+      "task": "Click the link on this page that opens a new browser window. Switch to the new window, verify it shows the text 'New Window'. Then close the new window and verify you are back on the original page.",
+      "url": "https://practice.expandtesting.com/windows",
+      "args": [
+        "--max-steps", "15",
+        "--time-budget", "180"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "TI-01 disappearing elements",
+      "task": "Look at the navigation menu on this page. If you see a 'Gallery' menu item, click it. If it is not visible, reload the page and check again up to 3 times until Gallery appears, then click it.",
+      "url": "https://the-internet.herokuapp.com/disappearing_elements",
+      "args": [
+        "--max-steps", "20",
+        "--time-budget", "240"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "TI-02 dropdown select option 2",
+      "task": "Open the dropdown list on this page and select 'Option 2'. Verify that Option 2 is now the selected value.",
+      "url": "https://the-internet.herokuapp.com/dropdown",
+      "args": [
+        "--max-steps", "10",
+        "--time-budget", "120"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "TI-03 nested frames",
+      "task": "This page contains nested frames. Find and read the text content displayed inside the MIDDLE frame. Report what text is shown there.",
+      "url": "https://the-internet.herokuapp.com/nested_frames",
+      "args": [
+        "--max-steps", "15",
+        "--time-budget", "180"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "SD-01 login add backpack verify cart",
+      "task": "Log into this site using username 'standard_user' and password 'secret_sauce'. After logging in, find the product named 'Sauce Labs Backpack' and click its 'Add to cart' button. Then click the cart icon to open the cart and verify that the Sauce Labs Backpack is listed in the cart. Do not proceed to checkout.",
+      "url": "https://www.saucedemo.com/",
+      "args": [
+        "--max-steps", "20",
+        "--time-budget", "240"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "SD-02 sort and add two cheapest items",
+      "task": "Log into SauceDemo using username 'standard_user' and password 'secret_sauce'. After login, use the sort dropdown to sort products by 'Price (low to high)'. Add the two cheapest products to the cart. Open the cart and verify that exactly two items appear. Do not proceed to checkout.",
+      "url": "https://www.saucedemo.com/",
+      "args": [
+        "--max-steps", "25",
+        "--time-budget", "300"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "UITP-01 dynamic id button click",
+      "task": "Find and click the blue button labelled 'Button with Dynamic ID' on this page.",
+      "url": "https://www.uitestingplayground.com/dynamicid",
+      "args": [
+        "--max-steps", "10",
+        "--time-budget", "120"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "UITP-02 AJAX wait success",
+      "task": "Click the button labelled 'Button Triggering AJAX Request'. Wait for the AJAX call to complete and a green success message to appear, then confirm you can see it on the page.",
+      "url": "https://www.uitestingplayground.com/ajax",
+      "args": [
+        "--max-steps", "15",
+        "--time-budget", "180"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "UITP-03 hidden layers click green",
+      "task": "Find and click the green button on this page. The click must register on the green button, not the overlapping blue button.",
+      "url": "https://www.uitestingplayground.com/hiddenlayers",
+      "args": [
+        "--max-steps", "10",
+        "--time-budget", "120"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "UITP-04 scroll and click hiding button",
+      "task": "Scroll down the page until the 'Hiding Button' becomes visible, then click it.",
+      "url": "https://www.uitestingplayground.com/scrollbars",
+      "args": [
+        "--max-steps", "12",
+        "--time-budget", "150"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "DEMOQA-01 small modal open and close",
+      "task": "Click the 'Show Small Modal' button on this page. Verify the modal dialog opens and shows content. Then click the 'Close' button inside the modal and verify the modal disappears.",
+      "url": "https://demoqa.com/modal-dialogs",
+      "args": [
+        "--max-steps", "12",
+        "--time-budget", "150"
+      ],
+      "expect": {
+        "success": true
+      }
+    },
+    {
+      "name": "DEMOQA-02 accordion expand all",
+      "task": "On this accordion page, click each of the three section headers one at a time to expand them: 'What is Lorem Ipsum?', 'Where does it come from?', and 'Why do we use it?'. Confirm that each panel opens to show text content.",
+      "url": "https://demoqa.com/accordian",
+      "args": [
+        "--max-steps", "15",
+        "--time-budget", "180"
+      ],
+      "expect": {
+        "success": true
+      }
+    }
+  ]
+}

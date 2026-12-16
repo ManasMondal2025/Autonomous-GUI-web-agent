@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.venv-venus-browser/
+.venv-ubuntu-controller/
+
+# Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*storage_state*.json
+*storage-state*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Datasets, benchmarks, weights, outputs & caches
+data/
+pretrained/
+reports/
+experiments/
+artifacts/
+captures/
+Ocr/
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.png
+*.jpg
+*.jpeg
+
+# Test outputs
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Keep small screenshot fixtures used by the browser and model readiness tests.
+!test_pages/fixtures/*.png
+!venus_model_readiness/assets/*.png
+
+# Logs
+*.log
+logs/
+
+# Local archives
+*.zip
+*.tar.gz
+
+# Browser extension icons
+!mac_chrome_controller/extension/icons/*.png
+!ubuntu_chorme_controller/extension/icons/*.png
+

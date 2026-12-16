@@ -1,0 +1,84 @@
+--- a/src/dashboard/static/style.css
++++ b/src/dashboard/static/style.css
+@@ -291,3 +291,81 @@
+ body.panel-mode #answer-input { flex:none; min-height:80px; }
+ body.panel-mode #task-setup { flex:none; }
+ body.panel-mode .update-controls { flex-direction:column; }
++/* The dashboard is embedded in the Venus Chrome side panel in this mode. */
++body.panel-mode {
++  color: #edf0fb;
++  background: #0d1321;
++}
++body.panel-mode .chat-pane { background: #0d1321; }
++body.panel-mode #chat {
++  gap: 12px;
++  padding: 15px 12px 18px;
++  scrollbar-color: #414c68 transparent;
++}
++body.panel-mode .msg {
++  max-width: 94%;
++  padding: 10px 12px;
++  border-radius: 13px;
++  line-height: 1.48;
++  box-shadow: 0 6px 16px rgba(0, 0, 0, .11);
++}
++body.panel-mode .msg.agent {
++  background: #1c2638;
++  border-color: #35445e;
++  border-top-left-radius: 4px;
++}
++body.panel-mode .msg.user {
++  background: linear-gradient(140deg, #5b4aab, #3b5a9e);
++  border: 1px solid rgba(185, 181, 255, .29);
++  border-top-right-radius: 4px;
++}
++body.panel-mode .msg.human-q {
++  background: #3a2d20;
++  border-color: #ad854a;
++  border-top-left-radius: 4px;
++}
++body.panel-mode .msg .ts { color: #a7aec3; }
++body.panel-mode #task-setup {
++  padding: 11px 13px;
++  border-top: 1px solid rgba(159, 170, 208, .15);
++  color: #b7c0dc;
++  font-size: 11px;
++  font-weight: 700;
++}
++body.panel-mode #task-url,
++body.panel-mode #answer-input,
++body.panel-mode #update-input {
++  border: 1px solid #41506e;
++  border-radius: 10px;
++  color: #f0f2fb;
++  background: #111a2b;
++  box-shadow: inset 0 1px 3px rgba(0, 0, 0, .12);
++}
++body.panel-mode #task-url { margin-top: 6px; }
++body.panel-mode #answer-form,
++body.panel-mode #update-form {
++  padding: 11px 12px;
++  border-top-color: rgba(159, 170, 208, .15);
++  background: #101728;
++}
++body.panel-mode #answer-form button,
++body.panel-mode #update-form button {
++  border: 1px solid #c5b7ff;
++  border-radius: 10px;
++  color: #231b43;
++  background: linear-gradient(135deg, #e9e2ff, #a995ff);
++  font-weight: 750;
++}
++body.panel-mode #answer-form button:disabled,
++body.panel-mode #update-form button:disabled {
++  color: #b6bed2;
++  border-color: #48516a;
++  background: #29334a;
++}
++body.panel-mode #attention-banner {
++  padding: 11px 13px;
++  border-bottom-color: #dcb46a;
++  color: #ffe4ad;
++  background: #59401f;
++}
++body.panel-mode #captcha-solved { border-radius: 10px; }

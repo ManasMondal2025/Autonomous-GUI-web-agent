@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Native Controller Ready</title>
+  <style>
+    body { margin: 0; font: 24px system-ui, sans-serif; }
+    button { position: fixed; inset: 0; width: 100vw; height: 100vh; border: 0; background: #e9f2ff; cursor: pointer; }
+    main { padding: 8vh 8vw; }
+    input { display: block; width: 80%; margin-top: 1rem; padding: 1rem; font: inherit; }
+  </style>
+</head>
+<body>
+  <button id="start" type="button">Native controller test: click anywhere on this page</button>
+  <script>
+    document.getElementById('start').addEventListener('click', () => {
+      document.title = 'Native Controller Click OK';
+      document.body.innerHTML = '<main>Click received. Typing test in progress.<input id="entry" aria-label="Typing test"><p id="result"></p></main>';
+      const entry = document.getElementById('entry');
+      entry.addEventListener('input', () => {
+        if (entry.value === 'native-input-42') {
+          document.title = 'Native Controller Type OK';
+          document.getElementById('result').textContent = 'PASS: native click and typing received.';
+        }
+      });
+      entry.focus();
+    });
+  </script>
+</body>
+</html>

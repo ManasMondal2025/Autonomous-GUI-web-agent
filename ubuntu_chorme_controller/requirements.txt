@@ -1,0 +1,4 @@
+Pillow>=10,<12
+mss>=9,<11
+numpy>=1.24,<3
+opencv-python-headless>=4.8,<4.12

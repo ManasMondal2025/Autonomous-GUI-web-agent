@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a0d18">
+  <title>Venus Agent Chat</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="panel-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M9 8 24 39 39 8" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="10" r="3" fill="currentColor"/></svg></span>
+        <span class="brand-copy"><small>YOUR BROWSER COPILOT</small><strong>Venus <em>Agent</em></strong></span>
+      </div>
+      <span id="bridge-state" class="bridge-pill" data-state="checking" role="status" aria-live="polite">Checking Chrome…</span>
+    </header>
+    <nav class="control-strip" aria-label="Browser controls">
+      <div class="bridge-actions">
+        <button id="attach" class="primary-button" type="button">Attach tab</button>
+        <button id="detach" class="secondary-button" type="button" hidden>Detach tab</button>
+      </div>
+      <details id="settings" class="tool-menu"><summary>Connection <span class="chevron" aria-hidden="true"></span></summary>
+        <div class="popover">
+          <form id="connect-form"><label for="dashboard-url">Local dashboard URL</label><div class="connection-input"><input id="dashboard-url" type="url" value="http://127.0.0.1:3001" spellcheck="false" required><button type="submit">Connect</button></div></form>
+          <p class="helper">The Mac task dashboard must be running. Default port: 3001.</p>
+        </div>
+      </details>
+      <details id="status-section" class="tool-menu"><summary><span class="status-dot" aria-hidden="true"></span>Status <span class="chevron" aria-hidden="true"></span></summary>
+        <div class="popover"><div id="panel-notice" role="status" aria-live="polite">Connecting to your local dashboard…</div></div>
+      </details>
+    </nav>
+    <section class="chat-area" aria-label="Agent chat">
+      <div class="chat-label"><span>AGENT CHAT</span><span class="chat-spark" aria-hidden="true">✦</span></div>
+      <iframe id="agent-chat" title="Venus task chat" allow="autoplay" src="about:blank"></iframe>
+    </section>
+  </div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

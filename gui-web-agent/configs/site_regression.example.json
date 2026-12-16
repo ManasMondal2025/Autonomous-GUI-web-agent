@@ -1,0 +1,26 @@
+{
+  "common_args": [
+    "--method", "som_dom",
+    "--max-steps", "8",
+    "--task-persistence",
+    "--intent-gate-mode", "hybrid"
+  ],
+  "scenarios": [
+    {
+      "name": "local state-transition smoke",
+      "task": "Status: Started",
+      "url": "file://test_pages/lh_smoke.html",
+      "args": [
+        "--vlm", "mock",
+        "--mock-responses", "configs/site_regression.mock.json",
+        "--no-planning",
+        "--no-task-compiler",
+        "--no-experience",
+        "--no-checkpoints"
+      ],
+      "expect": {
+        "success": true
+      }
+    }
+  ]
+}

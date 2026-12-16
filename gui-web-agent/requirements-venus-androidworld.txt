@@ -1,0 +1,4 @@
+# Install these in the Python 3.11+ AndroidWorld evaluator environment.
+# vLLM remains in its existing Python 3.10 environment and is reached by HTTP.
+Pillow>=10.4.0
+httpx>=0.27.2,<1

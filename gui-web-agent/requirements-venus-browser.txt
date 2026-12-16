@@ -1,0 +1,6 @@
+# Browser and benchmark runner for UI-Venus. These bounds also allow installation
+# into the existing vLLM environment without downgrading its Pydantic dependency.
+playwright==1.47.0
+Pillow>=10.4.0
+pydantic>=2.12.0,<3
+httpx>=0.27.2,<1
