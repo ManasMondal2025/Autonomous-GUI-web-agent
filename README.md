@@ -1,6 +1,6 @@
 <div align="center">
 
-# Venus GUI Web Agent
+# Autonomous GUI web agent with visual grounding
 
 **Give UI-Venus-2 a website and a task. Watch it work in a real browser, with Agent Chat beside the page.**
 
