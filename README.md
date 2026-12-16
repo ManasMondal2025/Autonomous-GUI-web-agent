@@ -12,7 +12,7 @@ Mac Chrome · Ubuntu Chrome · Ubuntu virtual Chromium
 
 ![IRCTC browser automation demo](assets/IRCTC_gif.gif)
 
-<div align="center"><sub>IRCTC demonstration at 2× playback: the agent reaches the payment step and stops. No payment is shown as completed.</sub></div>
+<div align="center"><sub>IRCTC demonstration: the agent reaches the payment step and stops. No payment is shown as completed.</sub></div>
 
 ## What you get
 
