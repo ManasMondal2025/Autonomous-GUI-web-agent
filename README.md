@@ -5,8 +5,9 @@
 <br>
 
 <img alt="UI-Venus-2-9B" src="https://img.shields.io/badge/Model-UI--Venus--2--9B-885CF6?style=for-the-badge">
-<img alt="macOS" src="https://img.shields.io/badge/macOS-Chrome-2476FF?style=for-the-badge&logo=googlechrome&logoColor=white">
-<img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-X11-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
+<img alt="Mac Chrome with Swift controller" src="https://img.shields.io/badge/macOS-Chrome%20%2B%20Swift-2476FF?style=for-the-badge&logo=googlechrome&logoColor=white">
+<img alt="Ubuntu Chrome with X11 controller" src="https://img.shields.io/badge/Ubuntu-Chrome%20%2B%20X11-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
+<img alt="Virtual Chromium with Playwright" src="https://img.shields.io/badge/Virtual-Chromium%20%2B%20Playwright-0E7490?style=for-the-badge">
 <img alt="Python 3.10 or newer" src="https://img.shields.io/badge/Python-3.10%2B-24B6A8?style=for-the-badge&logo=python&logoColor=white">
 
 # Autonomous GUI web agent with visual grounding
